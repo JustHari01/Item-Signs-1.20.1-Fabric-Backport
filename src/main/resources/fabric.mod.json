@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "itemsigns",
+  "version": "${version}",
+  "name": "Item Signs (UNOFFICIAL)",
+  "description": "Place items into signs the same way you can with item frames!",
+  "authors": [
+    "Roundaround"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/item-signs",
+    "sources": "https://github.com/JustHari01/Item-Signs-1.20.1-Fabric-Backport",
+    "issues": "https://github.com/JustHari01/Item-Signs-1.20.1-Fabric-Backport/issues"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "icon": "assets/itemsigns/icon.png",
+  "depends": {
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*"
+  },
+  "entrypoints": {
+    "main": [
+      "me.roundaround.itemsigns.ItemSignsMod"
+    ],
+    "ebe_v1": [
+      "me.roundaround.itemsigns.compat.EnhancedBlockEntitiesCompat"
+    ]
+  },
+  "mixins": [
+    "itemsigns.mixins.json"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "me.roundaround.itemsigns.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "SignBlockEntityMixin",
+    "AbstractSignBlockMixin",
+    "ItemStackMixin"
+  ],
+  "client": [
+    "SignBlockEntityRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
